@@ -20,7 +20,7 @@ function main(workbook: ExcelScript.Workbook) {
     let doutSnapTags = doutSnapTagsRaw.map(row => normalizeTag(String(row[0]).trim())).filter(tag => tag !== "");
     let ainSnapTags = ainSnapTagsRaw.map(row => normalizeTag(String(row[0]).trim())).filter(tag => tag !== "");
     let aoutSnapTags = aoutSnapTagsRaw.map(row => normalizeTag(String(row[0]).trim())).filter(tag => tag !== "");
-aaa
+
     // Sety pro porovnávání z raw dat
     let ioSet = new Set(ioTags);
     let dinSet = new Set(dinSnapTags);
